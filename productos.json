@@ -1,0 +1,314 @@
+[
+    {
+        "id": "decoración_muñecos_de_jengibre_navidad_no_ams",
+        "category": "Decoración",
+        "title": "Dúo de Jengibre Personalizado",
+        "description": "Dos simpáticos personajes de jengibre, listos para llevar un nombre y sumar un toque dulce y único a tu Navidad.",
+        "price": 0.0,
+        "image": "productos/decoración_muñecos_de_jengibre_navidad_no_ams/foto.jpg",
+        "modelFile": "",
+        "format": "No disponible",
+        "additionalCategories": [
+            "Temporada navideña"
+        ]
+    },
+    {
+        "id": "decoración_feliz_navidad_christmas_decorstand_wall_art",
+        "category": "Decoración",
+        "title": "Un Feliz Navidad para tu Hogar",
+        "description": "Dale la bienvenida a la época más especial con un alegre mensaje que llenará tu hogar de espíritu navideño.",
+        "price": 0.0,
+        "image": "https://makerworld.bblmw.com/makerworld/model/USa8bef2277a69f9/design/2025-11-12_3954106f582c1.png",
+        "modelFile": "modelos_3d/Temporada_navideña/02_Un_Feliz_Navidad_para_tu_Hogar/Feliz_Navidad.3mf",
+        "format": "3MF",
+        "additionalCategories": [
+            "Temporada navideña"
+        ]
+    },
+    {
+        "id": "decoración_arbol_navidad_personaliza_no_ams",
+        "category": "Decoración",
+        "title": "Arbolito Navideño a Tu Estilo",
+        "description": "Un arbolito encantador para crear una decoración muy tuya y hacer aún más especial cada rincón de estas fiestas.",
+        "price": 0.0,
+        "image": "https://makerworld.bblmw.com/makerworld/model/US89a74fd55b64d4/design/2025-10-07_0939d079084d9.jpg",
+        "modelFile": "modelos_3d/Temporada_navideña/03_Arbolito_Navideo_a_Tu_Estilo/Christmas_Sculptural_Tree_ES.stl",
+        "format": "STL",
+        "additionalCategories": [
+            "Temporada navideña"
+        ]
+    },
+    {
+        "id": "decoración_set_de_moldes_navideños_clásicos_de_navidad",
+        "category": "Decoración",
+        "title": "Sabores de Navidad en Cada Galleta",
+        "description": "Prepara momentos deliciosos y comparte la magia navideña con galletitas inspiradas en los clásicos de la temporada.",
+        "price": 0.0,
+        "image": "https://makerworld.bblmw.com/makerworld/model/US6963a7b2c2b8df/design/2025-11-11_40312570e137f8.jpg",
+        "modelFile": "modelos_3d/Temporada_navideña/04_Sabores_de_Navidad_en_Cada_Galleta/5_NAVIDAD_2.stl",
+        "format": "STL",
+        "additionalCategories": [
+            "Temporada navideña"
+        ]
+    },
+    {
+        "id": "decoración_copos_de_nieve",
+        "category": "Decoración",
+        "title": "Copos de Nieve Encantados",
+        "description": "Delicados copos que llevan la belleza del invierno a tu árbol, tus ventanas o ese rincón favorito de casa.",
+        "price": 0.0,
+        "image": "https://makerworld.bblmw.com/makerworld/model/US345f13065f7590/design/2025-10-22_db2f0e18a207c.jpg",
+        "modelFile": "modelos_3d/Temporada_navideña/05_Copos_de_Nieve_Encantados/earring_snowflakes.3mf",
+        "format": "3MF",
+        "additionalCategories": [
+            "Temporada navideña"
+        ]
+    },
+    {
+        "id": "decoración_bola_navidad_merry_christmas",
+        "category": "Decoración",
+        "title": "Bola Navideña Disney Personalizable",
+        "description": "Un mensaje festivo y alegre que hará brillar tu árbol y acompañará tus mejores recuerdos de Navidad.",
+        "price": 0.0,
+        "image": "productos/decoración_bola_navidad_merry_christmas/foto-bola-navideña-disney.png",
+        "modelFile": "",
+        "format": "No disponible",
+        "additionalCategories": [
+            "Temporada navideña"
+        ]
+    },
+    {
+        "id": "decoración_estrella_adorno_navidad_abuelo",
+        "category": "Decoración",
+        "title": "Estrella Especial para el Abuelo",
+        "description": "Una estrella llena de cariño para homenajear al abuelo y hacerle sentir muy presente en estas fiestas.",
+        "price": 0.0,
+        "image": "https://makerworld.bblmw.com/makerworld/model/US3b546714400831/design/2024-11-18_d048877b009c8.jpg",
+        "modelFile": "",
+        "format": "No disponible",
+        "additionalCategories": [
+            "Temporada navideña"
+        ]
+    },
+    {
+        "id": "decoración_knitted_santa_claus_christmas",
+        "category": "Decoración",
+        "title": "Papá Noel con Encanto Navideño",
+        "description": "La sonrisa de Papá Noel llega para llenar tu decoración de alegría, calidez y espíritu festivo.",
+        "price": 0.0,
+        "image": "https://makerworld.bblmw.com/makerworld/model/US1055211aa4ec0e/design/b9bd688881594935.jpg",
+        "modelFile": "",
+        "format": "No disponible",
+        "additionalCategories": [
+            "Temporada navideña"
+        ]
+    },
+    {
+        "id": "decoración_bola_de_navidad_personalizable_con_nombre",
+        "category": "Decoración",
+        "title": "Esfera Navideña con Tu Nombre",
+        "description": "Un adorno único con el nombre que elijas, perfecto para darle un lugar especial a cada persona en el árbol.",
+        "price": 0.0,
+        "image": "https://makerworld.bblmw.com/makerworld/model/US20769a1ec355d1/design/4992e4b1ac55bfd8.png",
+        "modelFile": "",
+        "format": "No disponible",
+        "additionalCategories": [
+            "Temporada navideña"
+        ]
+    },
+    {
+        "id": "decoración_christmas_reindeer",
+        "category": "Decoración",
+        "title": "Compañero Reno de Navidad",
+        "description": "Este simpático reno trae toda la alegría de las fiestas y se convierte en un compañero perfecto para decorar.",
+        "price": 0.0,
+        "image": "https://makerworld.bblmw.com/makerworld/model/US54e683eb15165c/design/2025-11-16_c540fbdd15f248.png",
+        "modelFile": "",
+        "format": "No disponible",
+        "additionalCategories": [
+            "Temporada navideña"
+        ]
+    },
+    {
+        "id": "decoración_knitted_reindeer_christmas",
+        "category": "Decoración",
+        "title": "Reno Navideño de Gran Corazón",
+        "description": "Un tierno reno de aire acogedor que añade personalidad y encanto a tu decoración navideña.",
+        "price": 0.0,
+        "image": "https://makerworld.bblmw.com/makerworld/model/US348cbd57d37b41/design/53c4087a0b48947c.jpg",
+        "modelFile": "modelos_3d/Temporada_navideña/12_Reno_Navideo_de_Gran_Corazn/KNITTED_REINDEER_ONE_PART.stl",
+        "format": "STL",
+        "additionalCategories": [
+            "Temporada navideña"
+        ]
+    },
+    {
+        "id": "decoración_esferas_de_navidad_personalizables_12g",
+        "category": "Decoración",
+        "title": "Esferas Navideñas con Tu Toque",
+        "description": "Dale un toque personal a tu árbol con esferas llenas de color, alegría y espíritu de celebración.",
+        "price": 0.0,
+        "image": "https://makerworld.bblmw.com/makerworld/model/US2c8b99e8c837dc/design/2025-11-17_934cbf91b14dd8.png",
+        "modelFile": "",
+        "format": "No disponible",
+        "additionalCategories": [
+            "Temporada navideña"
+        ]
+    },
+    {
+        "id": "decoración_low_poly_christmas_tree_ornaments",
+        "category": "Decoración",
+        "title": "Adornos de Árbol con Estilo Geométrico",
+        "description": "Adornos de líneas modernas para quienes buscan una Navidad original, elegante y llena de personalidad.",
+        "price": 0.0,
+        "image": "https://makerworld.bblmw.com/makerworld/model/USf1132edeb321aa/design/2025-11-05_c7c4cb0da332a.png",
+        "modelFile": "modelos_3d/Temporada_navideña/14_Adornos_de_rbol_con_Estilo_Geomtrico/arbol2.3mf",
+        "format": "3MF",
+        "additionalCategories": [
+            "Temporada navideña"
+        ]
+    },
+    {
+        "id": "decoración_knitted_snowman_christmas",
+        "category": "Decoración",
+        "title": "Muñeco de Nieve Encantador",
+        "description": "Una carita invernal llena de simpatía que hará sonreír a grandes y chicos durante las fiestas.",
+        "price": 0.0,
+        "image": "https://makerworld.bblmw.com/makerworld/model/USc4a59b1ad325a4/design/2026-01-07_be94d1ede31bf.jpg",
+        "modelFile": "modelos_3d/Temporada_navideña/15_Mueco_de_Nieve_Encantador/Knitted_Christmas_Snowman.3mf",
+        "format": "3MF",
+        "additionalCategories": [
+            "Temporada navideña"
+        ]
+    },
+    {
+        "id": "decoración_bola_de_navidad_editable",
+        "category": "Decoración",
+        "title": "Esfera Navideña a Tu Gusto",
+        "description": "Haz que tu árbol cuente una historia con una esfera especial, pensada para reflejar tu estilo navideño.",
+        "price": 0.0,
+        "image": "https://makerworld.bblmw.com/makerworld/model/USebc0e25e374ad9/design/2024-12-01_7bdf3522cb5df.jpg",
+        "modelFile": "modelos_3d/Temporada_navideña/16_Esfera_Navidea_a_Tu_Gusto/Bola_de_Navidad_Personalizable.3mf",
+        "format": "3MF",
+        "additionalCategories": [
+            "Temporada navideña"
+        ]
+    },
+    {
+        "id": "decoración_knitted_christmas_tree",
+        "category": "Decoración",
+        "title": "Arbolito Navideño con Encanto",
+        "description": "Un pequeño árbol de aire cálido que invita a celebrar y suma encanto a cualquier espacio.",
+        "price": 0.0,
+        "image": "https://makerworld.bblmw.com/makerworld/model/US2f9ea4e23d0974/design/30e5a5ed8c6e9ee0.jpg",
+        "modelFile": "",
+        "format": "No disponible",
+        "additionalCategories": [
+            "Temporada navideña"
+        ]
+    },
+    {
+        "id": "decoración_christmas_decorations",
+        "category": "Decoración",
+        "title": "Detalles que Visten la Navidad",
+        "description": "Pequeños detalles con espíritu festivo para transformar cada rincón y hacer más acogedora tu Navidad.",
+        "price": 0.0,
+        "image": "https://makerworld.bblmw.com/makerworld/model/US1fb3a4bde84885/design/2180e63f2ce5df10.png",
+        "modelFile": "",
+        "format": "No disponible",
+        "additionalCategories": [
+            "Temporada navideña"
+        ]
+    },
+    {
+        "id": "decoración_adornos_de_navidad_personalizables",
+        "category": "Decoración",
+        "title": "Adornos Navideños con Tu Toque",
+        "description": "Celebra a tu manera con adornos especiales que aportan un toque personal y alegre a tu árbol.",
+        "price": 0.0,
+        "image": "productos/decoración_adornos_de_navidad_personalizables/foto-adornos-tu-toque.png",
+        "modelFile": "modelos_3d/Temporada_navideña/19_Adornos_Navideos_con_Tu_Toque/Frantic_Jofo.stl",
+        "format": "STL",
+        "additionalCategories": [
+            "Temporada navideña"
+        ]
+    },
+    {
+        "id": "decoración_knitted_gingerbread_man_christmas",
+        "category": "Decoración",
+        "title": "Galletita de Jengibre Sonriente",
+        "description": "Una dulce galletita sonriente que aporta ternura y un aire acogedor a la decoración de estas fiestas.",
+        "price": 0.0,
+        "image": "https://makerworld.bblmw.com/makerworld/model/US5b1eea539fb7d8/design/2026-01-07_336d64a6da63c.jpg",
+        "modelFile": "",
+        "format": "No disponible",
+        "additionalCategories": [
+            "Temporada navideña"
+        ]
+    },
+    {
+        "id": "decoración_spiral_christmas_tree_with_star",
+        "category": "Decoración",
+        "title": "Arbolito Espiral con Estrella",
+        "description": "Un arbolito con movimiento y una estrella en lo alto para darle un toque diferente a tu decoración navideña.",
+        "price": 0.0,
+        "image": "https://makerworld.bblmw.com/makerworld/model/USea9deab61f2cbf/design/4a84c8d30b4dfb8d.png",
+        "modelFile": "",
+        "format": "No disponible",
+        "additionalCategories": [
+            "Temporada navideña"
+        ]
+    },
+    {
+        "id": "decoración_snowman_bowl",
+        "category": "Decoración",
+        "title": "Cuenco Invernal de Muñeco de Nieve",
+        "description": "Un cuenco con la simpatía de un muñeco de nieve, ideal para acompañar tus momentos especiales de invierno.",
+        "price": 0.0,
+        "image": "https://makerworld.bblmw.com/makerworld/model/USaeef3bfae24bfe/design/2025-11-05_35087f55025978.jpg",
+        "modelFile": "modelos_3d/Temporada_navideña/22_Cuenco_Invernal_de_Mueco_de_Nieve/snowman.3mf",
+        "format": "3MF",
+        "additionalCategories": [
+            "Temporada navideña"
+        ]
+    },
+    {
+        "id": "decoración_bowl_papa_noel",
+        "category": "Decoración",
+        "title": "Bowl Papá Noel",
+        "description": "Bowl decorativo con diseño de Papá Noel para sumar un toque navideño a tu hogar.",
+        "price": 0.0,
+        "image": "productos/decoración_bowl_papa_noel/foto.png",
+        "modelFile": "",
+        "format": "No disponible",
+        "additionalCategories": [
+            "Temporada navideña"
+        ]
+    },
+    {
+        "id": "decoración_adorno_gorro_navideño",
+        "category": "Decoración",
+        "title": "Adorno Gorro Navideño",
+        "description": "Adorno navideño inspirado en el gorro de Papá Noel.",
+        "price": 0.0,
+        "image": "productos/decoración_adorno_gorro_navideño/foto.png",
+        "modelFile": "",
+        "format": "No disponible",
+        "additionalCategories": [
+            "Temporada navideña"
+        ]
+    },
+    {
+        "id": "decoración_servilletero_navideño",
+        "category": "Decoración",
+        "title": "Servilletero Navideño",
+        "description": "Servilletero navideño con modelos a elección: Papá Noel, reno, muñeco de jengibre o muñeco de nieve.",
+        "price": 0.0,
+        "image": "productos/decoración_servilletero_navideño/foto.png",
+        "modelFile": "",
+        "format": "No disponible",
+        "additionalCategories": [
+            "Temporada navideña"
+        ]
+    }
+]

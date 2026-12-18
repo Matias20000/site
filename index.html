@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Krypt3D</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="brand-group">
+        <a class="logo" href="index.html" aria-label="Krypt3D - Inicio">
+          <img src="logo-krypt3d.png" alt="Krypt3D">
+        </a>
+        <p>Galería de objetos 3D.</p>
+      </div>
+      <a class="secondary-button" href="https://wa.me/5491123270981" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    </header>
+
+    <div class="christmas-ribbon" aria-label="Promoción navideña">
+      <span>🎁</span>
+      <strong>¡Especial Navidad Krypt3D!</strong>
+      <span>Ideas para celebrar estas fiestas 🎄</span>
+      <span>🎅</span>
+    </div>
+
+    <section class="hero-banner">
+      <div class="carousel" id="carousel">
+        <div class="carousel-list" id="carouselList"></div>
+        <button class="carousel-control prev" id="prevSlide" aria-label="Anterior">‹</button>
+        <button class="carousel-control next" id="nextSlide" aria-label="Siguiente">›</button>
+        <div class="carousel-dots" id="carouselDots"></div>
+        <div class="carousel-panel" id="carouselPanel">
+          <span class="product-badge" id="slideCategory"></span>
+          <h1 id="slideTitle"></h1>
+          <p id="slideDescription"></p>
+          <div class="hero-actions">
+            <label class="quantity-control">
+              <span>Cantidad</span>
+              <input type="number" id="slideQuantity" value="1" min="1" max="99" inputmode="numeric">
+            </label>
+            <button class="primary-button" id="consultSlideButton">Consultar precio</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="products" aria-labelledby="featuredTitle">
+      <div class="section-header">
+        <h2 id="featuredTitle">Modelos 3D destacados</h2>
+        <p>Haz clic en una tarjeta para abrir el detalle del producto.</p>
+        <label class="product-filter">
+          <span>Filtrar por categoría</span>
+          <select id="productFilter" aria-label="Filtrar productos por categoría">
+            <option value="Todos">Todos</option>
+            <option value="Temporada navideña">Temporada navideña</option>
+          </select>
+        </label>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+    <footer class="site-footer">
+      <span>Oferta mayorista: descuento a partir de 10 unidades.</span>
+      <small>© 2026 Krypt3D. Todos los derechos reservados.</small>
+    </footer>
+  </div>
+
+  <template id="productTemplate">
+    <article class="product-card">
+      <div class="product-visual" aria-hidden="true"></div>
+      <div class="product-content">
+        <span class="product-category"></span>
+        <h3 class="product-title"></h3>
+        <p class="product-description"></p>
+        <p class="product-colors"></p>
+        <div class="product-meta">
+          <strong class="product-price"></strong>
+        </div>
+        <div class="product-purchase-row">
+          <button class="add-button">Consultar precio</button>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="java.js"></script>
+</body>
+</html>

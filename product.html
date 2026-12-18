@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalle de producto 3D</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="detail-shell">
+    <header class="detail-header">
+      <div class="detail-brand-group">
+        <a class="logo" href="index.html" aria-label="Krypt3D - Inicio">
+          <img src="logo-krypt3d.png" alt="Krypt3D">
+        </a>
+        <a class="secondary-button" href="index.html">← Volver a la tienda</a>
+        <p class="subtitle">Explora el producto en detalle y acércalo con el mouse.</p>
+      </div>
+      <a class="secondary-button" href="https://wa.me/5491123270981" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    </header>
+
+    <div class="detail-layout">
+      <section class="zoom-card">
+        <div class="zoom-image" id="zoomImage"></div>
+        <input class="zoom-slider" id="zoomSlider" type="range" min="120" max="260" value="160" aria-label="Zoom en la imagen">
+      </section>
+
+      <aside class="detail-info">
+        <span class="product-badge" id="detailCategory"></span>
+        <h1 id="detailTitle"></h1>
+        <p class="price-tag" id="detailPrice"></p>
+        <p id="detailDescription"></p>
+        <p class="product-colors" id="detailColors"></p>
+        <a class="source-link" id="detailSource" target="_blank" rel="noopener noreferrer">Ver modelo original en MakerWorld</a>
+        <div class="actions-row">
+          <button class="primary-button" id="detailConsultButton">Consultar precio</button>
+        </div>
+        <div class="detail-purchase">
+          <label class="quantity-control">
+            <span>Cantidad</span>
+            <input type="number" id="detailQuantity" value="1" min="1" max="99" inputmode="numeric">
+          </label>
+        </div>
+      </aside>
+    </div>
+    <footer class="site-footer">
+      <span>Oferta mayorista: descuento a partir de 10 unidades.</span>
+      <small>© 2026 Krypt3D. Todos los derechos reservados.</small>
+    </footer>
+  </div>
+
+  <script src="detail.js"></script>
+</body>
+</html>
